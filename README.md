@@ -24,4 +24,4 @@ This website is made by: Lammert van der Ende, Jinwon Lee, Dion Freeke and Sande
 
 **Legal stuff**
 
-This is the first site we have made, the privacy decleration is partially made with chatGPT and we currently don't have cookies, so this site is probably not operating fully legal.
+This is the first site we have made, the privacy declaration is partially made with ChatGPT and we currently don't have cookies, so this site is probably not operating fully legal.
