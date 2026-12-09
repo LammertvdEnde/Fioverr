@@ -19,7 +19,7 @@ For any questions about this site please contact: lammertvanderende@fiorettileer
 
 **Authors**
 
-This website is made by: Lammert van der Ende, Jinwon Lee, Dion Freeke and Sander van der Peijl.
+This website is made by: Lammert, Dion, Jinwon and Sander.
 
 
 **Legal stuff**
