@@ -1,27 +1,18 @@
-**Fioverr**
+# Fioverr
 
+## Klantwens
+Tijd besparen door educatiemateriaal te laten maken door anderen.
 
-**About this project**
+## Hoofdissues
+- [D) Klantvraag en ontwerp](https://github.com/LammertvdEnde/Fioverr/issues/18)
+- [E) Bouw en eerste tests](https://github.com/LammertvdEnde/Fioverr/issues/24)
+- [I) Verbetering en hertests](https://github.com/LammertvdEnde/Fioverr/issues/25)
+- [M) Uitleg en samenwerking](https://github.com/LammertvdEnde/Fioverr/issues/26)
 
-This project is made by 4 students for a computer science project.
-We aim to make creating school projects and learning easier.
+## Zo gebruik je het
+1. Ga naar de site en kies waarin je hulp nodig hebt.
+2. Klik op de knop bij jouw keuze en vul de betreffende informatie in
 
-
-**Using this website**
-
-Using this website isn't complicated, simply click this link or paste it in your adress bar: https://www.fioverr.pages.dev, this will take you to our site.
-
-
-**Support**
-
-For any questions about this site please contact: lammertvanderende@fiorettileerling.nl
-
-
-**Authors**
-
-This website is made by: Lammert, Dion, Jinwon and Sander.
-
-
-**Legal stuff**
-
-This is the first site we have made, the privacy declaration is partially made with ChatGPT and we currently don't have cookies, so this site is probably not operating fully legal.
+## Code en demo
+- [Broncode](https://github.com/LammertvdEnde/Fioverr)
+- [Open de demo](https://fioverr.pages.dev/homepage)
