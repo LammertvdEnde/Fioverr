@@ -16,3 +16,7 @@ Tijd besparen door educatiemateriaal te laten maken door anderen.
 ## Code en demo
 - [Broncode](https://github.com/LammertvdEnde/Fioverr)
 - [Open de demo](https://fioverr.pages.dev/homepage)
+
+  
+## Status tracker
+https://docs.google.com/spreadsheets/d/1Nif-urdNLMxhZiOvsSYjAJFYev5pNY-tSVfA8iJiBbQ/edit?gid=0#gid=0
